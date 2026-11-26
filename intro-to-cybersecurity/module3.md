@@ -20,12 +20,13 @@ How? -> choose a folder > properties > advanced > Encrypt contents to secure dat
 The only way to be certain that data or files are not recoverable is to physically destroy the hard drive or storage device.
 
 
-**Data Ownership**
-The Terms of Service are a legally binding contract that governs the rules of the relationship between you, the service provider and others who use the service.
-Before agreeing to use an online service, read the privacy policy and terms of service to understand how your data will be used. Use strong, unique passwords and enable two-factor authentication (2FA) to protect your account. Avoid sharing sensitive information unless necessary. Regularly update your software and review account activity. Be cautious of phishing attempts and only access services from secure networks.
-To protect your data and safeguard your account, you should: always read the Terms of Service when registering for a new service and decide whether the service is worth waiving your rights to your data for
-select your privacy settings rather than accepting the default, limit the group of people you share content with, review the service provider’s security policy to understand what they are doing to protect your data,
-change your passwords periodically, use a complex password and two factor authentication to secure your account.
+**Data Ownership (lab "Who owns your data?")**
+The lab is about reading the Terms of Service of the apps we use. The ToS is a real, legally binding contract between me, the provider and the other users, and it often gives the provider rights over what I upload.
+What I'll do from now on:
+- read the ToS and privacy policy before signing up and ask myself if the service is worth the rights I give away
+- change the privacy settings instead of keeping the defaults, and share with as few people as possible
+- check what the provider says it does to protect my data
+- strong unique passwords + 2FA, and watch out for phishing
 
 
 **Two Factor Authentication** adds an extra layer of security for account logins.
@@ -35,7 +36,7 @@ change your passwords periodically, use a complex password and two factor authen
 - Private browsing = less data of yourself trhough the internet bcs disabled cookies & traces of your roundabouts.
 
 
-Password manager applications can protect passwords by saving them in a secure encrypted form. They enable random passwords to be generated and managed easily, averting the need for users to have the same password for multiple accounts, which presents a security risk.
+Password managers store passwords encrypted and generate random ones, so there's no excuse to reuse the same password everywhere (which is the real risk).
 
 
 Quiz Module 3 Result: <img width="1022" height="644" alt="image" src="https://github.com/user-attachments/assets/afbd4e1e-c186-46f6-9bfe-02a9af7ba3ab" />

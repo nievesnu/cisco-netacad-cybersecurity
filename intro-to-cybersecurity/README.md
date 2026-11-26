@@ -13,7 +13,7 @@
 | [exam.md](exam.md) | Final exam · Examen final |
 | [certificate.pdf](certificate.pdf) | Certificate · Certificado |
 | [study-notes.pdf](study-notes.pdf) | Compiled notes · Apuntes compilados |
-| [resources/breach-examples.md](resources/breach-examples.md) | Real breach analysis · Análisis de brechas reales |
-| [resources/key-parts.md](resources/key-parts.md) | Malware summary (ES) · Resumen de malware |
+| [breach-analysis.md](breach-analysis.md) | Real breach analysis · Análisis de brechas reales |
+| [malware-summary-es.md](malware-summary-es.md) | Malware summary (ES) · Resumen de malware |
 
 ← [Back · Volver](../README.md)

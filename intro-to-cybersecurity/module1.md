@@ -67,25 +67,23 @@ The link led to a **fake login page**. When users entered their credentials, att
 **Practical Case 1**: 
 - Data: Massive data breach in an hotel chain the hackers couldn´t access account or financial info.
 - Vulnerability: hackers gained access via customer database by using employees login details
-- Result: The hackers stole the personal information of over three million hotel guests. This included their names, email addresses and phone numbers.
+- Result: personal data of more than three million guests stolen (names, emails, phone numbers).
+
 **Practical Case 2**: 
-- Data: bad management of clients information - can be used for phising malware and fraud
-- Vulnerability: leaving it at the public site - bad security practice (control your access via 2fa or smt!)
-- Result: Hackers are targeting the increasing numbers of organizations who are migrating to the cloud or using cloud-based services and resources. In this scenario, hackers were able to take advantage of an organization’s poor security practices. Unsecured cloud databases left exposed on the Internet present a huge vulnerability and one that attackers will seek to exploit to gain easy access to valuable organizational data.  
+- Data: client information badly managed, useful for phishing, malware and fraud
+- Vulnerability: a cloud database left open on the Internet - bad security practice (control your access via 2fa or smt!)
+- Result: attackers go after companies moving to the cloud, and an unprotected database is the easiest way in.
 
-In both cases, the organizations need to invest in improved security practices.
+**My takeaway:** neither case needed a sophisticated attack, just bad practices. What I would fix:
 
-This might include:
+- train staff so they can recognise an attack
+- 2FA for anyone touching sensitive data
+- keep logs and monitor them to catch unusual activity early
+- store customer passwords salted and hashed with a strong algorithm
+- keep cloud resources in a private network segment, not exposed to the Internet
+- internal systems and personal data only reachable through a VPN
 
-- investing in cybersecurity training for all staff so that they are aware of and able to spot a cyber attack
-- enforcing two factor authentication for employees accessing files and applications that contain sensitive data
-- maintaining log files and ongoing monitoring to identify anomalous behavior that might indicate a data breach
-- storing the passwords of customers using a combination of salting and robust hashing algorithms
-- separating cloud-based resources from the public Internet into an isolated private network segment
-- granting employee access to personal data and internal systems only via a secure VPN connection.
-
-https://www.netacad.com/content/i2cs/7.1/courses/content/m1/en-US/assets/m1-lab-what-was-taken.pdf
-→ My analysis of three real breaches: [resources/breach-examples.md](resources/breach-examples.md)
+**Lab "What was taken?":** the module asks you to look up other real breaches and document them. → My answer, with three 2025 cases: [breach-analysis.md](breach-analysis.md)
 
 ## Types of Attackers
 

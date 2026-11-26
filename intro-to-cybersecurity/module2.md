@@ -37,8 +37,8 @@
 ## Hardware Vulnerabilities
 
 * Result from design flaws in specific device models.
-* **Example**: *SYNful Knock* on Cisco IOS (2015) allowed attackers to gain control of enterprise-grade routers, such as the legacy Cisco ISR routers, from which they could monitor all network communication and infect other network devices. This vulnerability was introduced into the system when an altered IOS version was installed on the routers.
-* **Prevention**: Verify firmware integrity and restrict physical access. Verify the integrity of the downloaded IOS image and limit the physical access of such equipment to authorized personnel only.
+* **Example**: *SYNful Knock* (2015). Someone installed a modified Cisco IOS image on old ISR routers, which gave the attackers control of the router: they could watch all the traffic going through it and use it to infect other devices on the network.
+* **Prevention**: check the integrity (hash/signature) of any firmware image before installing it, and only let authorised people physically touch network equipment.
 
 ---
 

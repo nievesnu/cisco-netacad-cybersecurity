@@ -1,3 +1,7 @@
+# Lab "What was taken?": análisis de brechas reales
+
+El laboratorio del módulo 1 pide buscar brechas de seguridad reales y documentar qué se robó, cómo lo consiguieron los atacantes y qué habría que hacer para que no se repita. Estos son los tres casos que elegí, todos de 2025.
+
 ## Caso 1: Brecha de datos de Qantas (julio 2025)
 
 ### What was taken?

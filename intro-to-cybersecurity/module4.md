@@ -79,10 +79,10 @@ Image: Cisco's Threat Grid <img width="1054" height="563" alt="image" src="https
 
 #### Teams Involved
 
-* **SOC team**: Secure Operations Center collects actionable security data.
-* **Incident Response team**:  has access to forensically sound information then analyzes behavior for faster mitigation.
-* **Threat Intelligence team**: enhances defense through analysis, improving the organization’s security infrastructure..
-* **Engineering team**:  is able to consume and act on threat information faster, often in an automated way.
+* **SOC (Security Operations Center)**: watches everything and turns raw alerts into data you can act on.
+* **Incident Response**: gets reliable forensic evidence and analyses what the attacker did, so the fix comes faster.
+* **Threat Intelligence**: studies threats and feeds that back to improve the organisation's defences.
+* **Engineering**: applies what the others find, as fast as possible and ideally automated.
 ---
 
 ### Security Best Practices
@@ -142,12 +142,12 @@ A controlled attack to identify and fix vulnerabilities:
 
 ### Risk Management
 
-Risk management is the formal process of continuously identifying and assessing risk in an effort to reduce the impact of threats and vulnerabilities. You cannot eliminate risk completely but you can determine acceptable levels by weighing up the impact of a threat with the cost of implementing controls to mitigate it. The cost of a control should never be more than the value of the asset you are protecting.
+An ongoing process to find risks and reduce their impact. Risk never goes to zero: the point is to decide what level is acceptable by comparing the impact of a threat with what it costs to control it. Key rule: **a control should never cost more than the asset it protects.**
 
-1. **Frame the risk**: Identify the threats that increase risk. Threats may include processes, products, attacks, potential failure or disruption of services, negative perception of an organization’s reputation, potential legal liability or loss of intellectual property.
-2. **Assess the risk**: Determine the severity that each threat poses. For example, some threats may have the potential to bring an entire organization to a standstill, while other threats may be only minor inconveniences. Risk can be prioritized by assessing financial impact (a quantitative analysis) or scaled impact on an organization's operation (a qualitative analysis).
-3. **Respond to the risk**: Develop an action plan to reduce overall organization risk exposure, detailing where risk can be eliminated, mitigated, transferred or accepted.
-4. **Monitor the risk**: Continuously review any risk reduced through elimination, mitigation or transfer actions. Remember, not all risks can be eliminated, so you will need to closely monitor any threats that have been accepted.
+1. **Frame**: list the threats (attacks, service outages, reputation damage, legal liability, loss of intellectual property…).
+2. **Assess**: how bad is each one? Some can stop the whole company, others are just annoying. It can be measured in money (quantitative) or by impact on operations (qualitative).
+3. **Respond**: action plan, deciding for each risk whether to eliminate, mitigate, transfer (e.g. insurance) or accept it.
+4. **Monitor**: keep reviewing, especially the risks that were accepted.
 
 ---
 
@@ -164,10 +164,12 @@ Cisco’s Computer Security Incident Response Team works with global partners (F
 ---
 
 
-* An IPS can block or deny traffic based on a positive rule or signature match.
-* An IDS scans data against a database of rules or attack signatures, looking for malicious traffic.
-* A DLP system is designed to stop sensitive data from being stolen from or escaping a network. 
-* A SIEM system collects and analyzes security alerts, logs and other real-time and historical data from security devices on the network.
+**Quick recap for myself:**
+
+* **IDS**: compares traffic against rules/signatures and *alerts*.
+* **IPS**: same, but *blocks* the traffic when a rule matches.
+* **DLP**: stops sensitive data from leaving the network.
+* **SIEM**: collects logs and alerts from all the security devices and analyses them, live and historically.
 
 ---
 ### Exam Result

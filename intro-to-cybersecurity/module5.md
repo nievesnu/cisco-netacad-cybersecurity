@@ -2,45 +2,31 @@
 
 ### Legal & Ethical Issues
 
-* **Personal Legal Issues vs Corporate Legal Issues**
-  If you are unsure whether an action or behavior might be illegal, **assume it is illegal and do not do it**. Always check with the organization's legal or HR department.
-  International law and cybersecurity is a constantly evolving field. There are no traditional geographic boundaries in cyberspace.
+* **Personal vs corporate legal issues**: the golden rule of the module is *if I'm not sure something is legal, I treat it as illegal and don't do it*, and I ask the legal or HR department first. Cyberspace has no borders, so international law is still catching up.
+* **Codes of ethics**: associations such as the **ISSA** (Information Systems Security Association) publish codes of ethics to guide how security professionals should act.
 
-* **Information Systems Security Association (ISSA)**
-  An organization that has published **Codes of Ethics** to help guide employee actions and behaviors.
+**My own checklist before acting** (inspired by the ethics decision tree the course provides):
 
-[Download Ethics Decision Tree (PDF)](https://github.com/nievesnu/cybersecurity-portfolio/raw/main/courses/Introduction%20to%20Cybersecurity/resources/Ethics_Decision_Tree.pdf)
+1. Is it legal? If I don't know → assume it isn't.
+2. Does it follow my organisation's policies and the code of ethics?
+3. Do I have permission from the owner of the system or data?
+4. Would I be comfortable if it became public or my manager found out?
+
+If any answer is "no", I stop and ask before doing anything.
 
 ---
 
 ### Education & Careers
 
-Professional certifications are a great way to verify your skills and knowledge and can also boost your career.
+Certifications are a way to prove what you know and to open doors. The ones the course mentions, with the prices I found when I looked them up:
 
-* **Cisco Certified Support Technician (CCST) Cybersecurity**
-  Entry-level certification for newcomers preparing to start their cybersecurity career. Ideal for high school, early college students, or career changers. No expiration or recertification required.
-  **Cost:** \$125
-  [More info](https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html)
-
-* **CompTIA Security+**
-  Entry-level security certification meeting U.S. Department of Defense Directive 8570.01-M requirements — important for IT security roles in federal government.
-  **Cost:** \$340
-  [More info](https://www.innovativelearning.eu/es/productos/comptia-security.html)
-
-* **EC Council Certified Ethical Hacker (CEH)**
-  Tests knowledge of identifying system weaknesses and vulnerabilities using the same tools as malicious hackers, but lawfully.
-  **Cost:** \$1,759.00 before tax
-  [More info](https://iclass.eccouncil.org/product/certified-ethical-hacker/)
-
-* **(ISC)² Certified Information Systems Security Professional (CISSP)**
-  One of the most recognized security certifications. Requires at least five years of relevant experience to sit for the exam.
-  **Cost:** €191.04 – €719.04
-  [More info](https://www.isc2.org/register-for-exam/)
-
-* **Cisco Certified CyberOps Associate**
-  Validates skills for associate-level cybersecurity analysts in Security Operations Centers (SOC).
-  **Cost:** \$300 (exam only)
-  [More info](https://nasroo.com/professional-certificates/cisco-certified-cyberops-associate/)
+| Certification | What it is for | Cost |
+|---|---|---|
+| [Cisco CCST Cybersecurity](https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-cybersecurity.html) | Very first step for people starting out (students or career changers). Doesn't expire | $125 |
+| [CompTIA Security+](https://www.innovativelearning.eu/es/productos/comptia-security.html) | The classic entry-level security certification; required for many US government IT security jobs (DoD 8570) | $340 |
+| [EC-Council CEH](https://iclass.eccouncil.org/product/certified-ethical-hacker/) | Ethical hacking: finding weaknesses with the same tools as attackers, but legally | $1,759 + tax |
+| [(ISC)² CISSP](https://www.isc2.org/register-for-exam/) | One of the most respected; needs at least 5 years of experience | €191 – €719 |
+| [Cisco CyberOps Associate](https://nasroo.com/professional-certificates/cisco-certified-cyberops-associate/) | Associate-level SOC analyst skills, the one closest to the path I want | $300 (exam) |
 
 ---
 
