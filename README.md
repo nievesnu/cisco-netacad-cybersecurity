@@ -3,15 +3,15 @@
 ![Cisco NetAcad](https://img.shields.io/badge/Cisco-Networking%20Academy-1BA0D7?logo=cisco&logoColor=white)
 ![Certificate](https://img.shields.io/badge/Introduction%20to%20Cybersecurity-certified%20(Jul%202025)-success)
 
-🇬🇧 My notes, results and case analyses from the Cisco Networking Academy cybersecurity courses.
+**EN** · My notes, results and case analyses from the Cisco Networking Academy cybersecurity courses.
 
-🇪🇸 Mis apuntes, resultados y análisis de casos de los cursos de ciberseguridad de Cisco Networking Academy.
+**ES** · Mis apuntes, resultados y análisis de casos de los cursos de ciberseguridad de Cisco Networking Academy.
 
 ---
 
 ## Introduction to Cybersecurity ✅
 
-| | 🇬🇧 | 🇪🇸 |
+| | **EN** · | **ES** · |
 |---|---|---|
 | 🎓 [Certificate](intro-to-cybersecurity/certificate.pdf) | Course completion certificate | Certificado de finalización |
 | 📊 [Initial check](intro-to-cybersecurity/intro.md) → [Final exam](intro-to-cybersecurity/exam.md) | Knowledge check before the course vs. final exam, to measure progress | Evaluación antes del curso frente al examen final, para medir el progreso |
@@ -26,7 +26,7 @@
 4. [Protecting the Organization](intro-to-cybersecurity/module4.md): firewalls, IDS/IPS, VPN, port scanning with Nmap, NetFlow, SOC and CSIRT, pentesting phases, risk management
 5. [Will Your Future Be in Cybersecurity?](intro-to-cybersecurity/module5.md): legal and ethical issues, certifications (CCST, Security+, CEH, CISSP, CyberOps)
 
-🇪🇸 Resumen en español de los tipos de malware: [malware-es.md](intro-to-cybersecurity/malware-es.md)
+**ES** · Resumen en español de los tipos de malware: [malware-es.md](intro-to-cybersecurity/malware-es.md)
 
 ## Endpoint Security *(in progress · en curso)*
 

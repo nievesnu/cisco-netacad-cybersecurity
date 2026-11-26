@@ -1,6 +1,6 @@
 # Cisco NetAcad: Introduction to Cybersecurity
 
-🇬🇧 Notes and results from the course, module by module. 🇪🇸 Apuntes y resultados del curso, módulo a módulo.
+**EN** · Notes and results from the course, module by module. **ES** · Apuntes y resultados del curso, módulo a módulo.
 
 | File · Archivo | Content · Contenido |
 |---|---|
