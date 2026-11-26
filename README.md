@@ -15,7 +15,7 @@
 |---|---|---|
 | 🎓 [Certificate](intro-to-cybersecurity/certificate.pdf) | Course completion certificate | Certificado de finalización |
 | 📊 [Initial check](intro-to-cybersecurity/intro.md) → [Final exam](intro-to-cybersecurity/exam.md) | Knowledge check before the course vs. final exam, to measure progress | Evaluación antes del curso frente al examen final, para medir el progreso |
-| 🔎 [Breach analysis](intro-to-cybersecurity/breach-analysis.md) | Three real 2025 breaches (Qantas, an exposed Azure Blob container, a 16-billion-credential leak): what was taken, how, and how to prevent it | Tres brechas reales de 2025 (Qantas, un contenedor Azure Blob expuesto, una filtración de 16.000 millones de credenciales): qué se robó, cómo y cómo prevenirlo |
+| 🔎 [Breach analysis](intro-to-cybersecurity/breaches.md) | Three real 2025 breaches (Qantas, an exposed Azure Blob container, a 16-billion-credential leak): what was taken, how, and how to prevent it | Tres brechas reales de 2025 (Qantas, un contenedor Azure Blob expuesto, una filtración de 16.000 millones de credenciales): qué se robó, cómo y cómo prevenirlo |
 | 📝 [Study notes (PDF)](intro-to-cybersecurity/study-notes.pdf) | All module notes compiled | Todos los apuntes compilados |
 
 **Modules · Módulos**
@@ -26,7 +26,7 @@
 4. [Protecting the Organization](intro-to-cybersecurity/module4.md): firewalls, IDS/IPS, VPN, port scanning with Nmap, NetFlow, SOC and CSIRT, pentesting phases, risk management
 5. [Will Your Future Be in Cybersecurity?](intro-to-cybersecurity/module5.md): legal and ethical issues, certifications (CCST, Security+, CEH, CISSP, CyberOps)
 
-🇪🇸 Resumen en español de los tipos de malware: [malware-summary-es.md](intro-to-cybersecurity/malware-summary-es.md)
+🇪🇸 Resumen en español de los tipos de malware: [malware-es.md](intro-to-cybersecurity/malware-es.md)
 
 ## Endpoint Security *(in progress · en curso)*
 

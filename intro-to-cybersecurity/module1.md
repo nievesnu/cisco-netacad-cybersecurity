@@ -83,7 +83,7 @@ The link led to a **fake login page**. When users entered their credentials, att
 - keep cloud resources in a private network segment, not exposed to the Internet
 - internal systems and personal data only reachable through a VPN
 
-**Lab "What was taken?":** the module asks you to look up other real breaches and document them. → My answer, with three 2025 cases: [breach-analysis.md](breach-analysis.md)
+**Lab "What was taken?":** the module asks you to look up other real breaches and document them. → My answer, with three 2025 cases: [breaches.md](breaches.md)
 
 ## Types of Attackers
 
