@@ -85,7 +85,7 @@ This might include:
 - granting employee access to personal data and internal systems only via a secure VPN connection.
 
 https://www.netacad.com/content/i2cs/7.1/courses/content/m1/en-US/assets/m1-lab-what-was-taken.pdf
--> https://github.com/nievesnu/cybersecurity-portfolio/courses/Introduction to Cybersecurity/breach-examples.md
+→ My analysis of three real breaches: [resources/breach-examples.md](resources/breach-examples.md)
 
 ## Types of Attackers
 
